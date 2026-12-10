@@ -35,7 +35,7 @@ Para os testes, foram criadas duas wordlists simples no Kali Linux dentro da pas
   msfadmin
   teste
   ```
-
+![Criação das Wordlists](imagens/PrintsKali/criarWordlists.png)
 ---
 
 ## Cenários Executados
@@ -50,7 +50,7 @@ medusa -h 192.168.56.102 -U users.txt -P passwords.txt -M ftp -t 6
 **Resultado:** Credencial válida encontrada:
 - **Usuário:** `msfadmin` | **Senha:** `msfadmin` (`[SUCCESS]`)
 
-![Ataque Brute Force em FTP](images/02-ataque-ftp.png)
+![Ataque Brute Force em FTP](imagens/PrintsKali/.png)
 
 ---
 

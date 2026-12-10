@@ -65,7 +65,7 @@ Durante os testes, foram observados dois comportamentos importantes na prática:
   ```
   O módulo `http` (voltado para autenticação HTTP Basic) ignorou os parâmetros de formulário (`PAGE`, `FORM`, `FAIL`) e gerou falsos positivos, demonstrando na prática a importância de validar os resultados obtidos por ferramentas automatizadas.
 
-![Teste em Formulário Web DVWA](imagens/medusaDVWA.png)
+![Teste em Formulário Web DVWA](imagens/PrintsKali/medusaDVWA.png)
 
 ---
 
@@ -79,7 +79,7 @@ medusa -h 192.168.56.102 -U users.txt -P passwords.txt -M smbnt -t 2 -T 50
 **Resultado:** Credencial válida encontrada com acesso administrativo:
 - **Usuário:** `msfadmin` | **Senha:** `msfadmin` (`[SUCCESS (ADMIN$ - Access Allowed)]`)
 
-![Password Spraying em SMB](imagens/exploraçãoSMB.png)
+![Password Spraying em SMB](imagens/PrintsKali/exploraçãoSMB.png)
 
 ---
 

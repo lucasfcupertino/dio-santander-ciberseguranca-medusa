@@ -2,11 +2,9 @@
 
 Projeto prático desenvolvido para o bootcamp **Santander - Cibersegurança do Zero à Prática** na [DIO](https://www.dio.me), com o objetivo de simular ataques de força bruta e *password spraying* em ambiente controlado utilizando **Kali Linux** e **Medusa**, além de propor medidas de prevenção.
 
-> ⚠️ **Aviso:** Todos os testes foram executados exclusivamente em ambiente de laboratório isolado (rede *Host-Only* no VirtualBox), com fins educacionais.
-
 ---
 
-## 🛠️ Ambiente Utilizado
+## Ambiente Utilizado
 
 - **Virtualizador:** Oracle VirtualBox (rede interna *Host-Only*)
 - **Máquina Atacante:** Kali Linux
@@ -17,7 +15,7 @@ Projeto prático desenvolvido para o bootcamp **Santander - Cibersegurança do Z
 
 ---
 
-## 📄 Wordlists Utilizadas
+## Wordlists Utilizadas
 
 Para os testes, foram criadas duas wordlists simples no Kali Linux dentro da pasta `~/projetoMedusa`:
 
@@ -40,7 +38,7 @@ Para os testes, foram criadas duas wordlists simples no Kali Linux dentro da pas
 
 ---
 
-## 🎯 Cenários Executados
+## Cenários Executados
 
 ### 1. Força Bruta em FTP
 Ataque de força bruta contra o serviço FTP do Metasploitable 2 utilizando o módulo `ftp` do Medusa:
@@ -85,7 +83,7 @@ medusa -h 192.168.56.102 -U users.txt -P passwords.txt -M smbnt -t 2 -T 50
 
 ---
 
-## 🛡️ Medidas de Mitigação e Prevenção
+## Medidas de Mitigação e Prevenção
 
 Para proteger sistemas contra ataques de força bruta e *password spraying*, recomenda-se:
 

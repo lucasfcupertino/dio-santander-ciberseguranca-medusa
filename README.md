@@ -11,7 +11,7 @@ Projeto prático desenvolvido para o bootcamp **Santander - Cibersegurança do Z
 - **Máquina Alvo:** Metasploitable 2 (`192.168.56.102`)
 - **Ferramenta Principal:** Medusa v2.3
 
-![IP do Metasploitable 2](images/01-ambiente-ip.png)
+![IP do Metasploitable 2](imagens/SploitableIP.png)
 
 ---
 
